@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChessArena | Multiplayer Chess</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+        <header class="header">
+            <h1>♟ ChessArena</h1>
+            <p>Two players. One board. Endless possibilities.</p>
+        </header>
+
+        <main class="game-container">
+
+            <section class="game-info">
+                <h2 id="turn-display">White to move</h2>
+                <p id="game-status">Game ready</p>
+            </section>
+
+            <div id="chessboard"></div>
+
+            <div class="controls">
+                <button id="undo-btn">Undo</button>
+                <button id="restart-btn">Restart</button>
+            </div>
+
+        </main>
+
+        <footer>
+            <p>Built with HTML, CSS & JavaScript.</p>
+        </footer>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+<script src="./script.js"></script>
+
+</body>
+</html>
